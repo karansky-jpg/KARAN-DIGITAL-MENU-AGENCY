@@ -1,0 +1,717 @@
+KARAN DIGITAL MENU AGENCY
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KARAN DIGITAL MENU AGENCY - Luxury, ​Hygienic and ​Accessible</title>
+    <!-- Google Fonts: Cinzel for luxury serif headers, Plus Jakarta Sans for modern clean body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Cinzel', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        luxury: {
+                            gold: '#D4AF37',       /* Metallic Gold */
+                            champagne: '#F3E5AB',  /* Light Warm Champagne */
+                            bronze: '#A3704C',     /* Deep Gold/Bronze */
+                            dark: '#0B0B0B',       /* True Premium Black */
+                            charcoal: '#1A1A1A',   /* Smooth Gray-Black */
+                            card: '#121212',       /* Premium card background */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar to match premium theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B0B0B;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+        /* Soft pulsing glow for luxury presentation */
+        .gold-glow {
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.15);
+        }
+        .gold-glow-hover:hover {
+            box-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+            transition: all 0.5s ease;
+        }
+    </style>
+</head>
+<body class="bg-luxury-dark text-stone-200 font-sans selection:bg-luxury-gold selection:text-luxury-dark overflow-x-hidden">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-luxury-dark/90 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex flex-col">
+                <span class="font-serif tracking-[0.25em] text-lg md:text-xl text-white font-semibold">KARAN</span>
+                <span class="font-sans text-[9px] tracking-[0.4em] text-luxury-gold -mt-1 font-medium">DIGITAL MENU AGENCY</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex items-center space-x-10 text-xs tracking-[0.2em] font-medium text-stone-300">
+                <a href="#about" class="hover:text-luxury-gold transition-colors duration-300">THE AGENCY</a>
+                <a href="#services" class="hover:text-luxury-gold transition-colors duration-300">SERVICES</a>
+                <a href="#showcase" class="hover:text-luxury-gold transition-colors duration-300">PREVIEW</a>
+                <a href="#contact" class="hover:text-luxury-gold transition-colors duration-300">CONTACT</a>
+            </nav>
+
+            <!-- Call to Action -->
+            <div class="flex items-center gap-4">
+                <a href="tel:+919812767276" class="hidden sm:inline-flex items-center gap-2 text-xs tracking-[0.15em] border border-luxury-gold/30 hover:border-luxury-gold bg-luxury-gold/5 hover:bg-luxury-gold/10 text-luxury-gold px-5 py-2.5 rounded-full transition-all duration-300 font-medium">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.387a12.035 12.035 0 0 1-7.108-7.108c-.145-.44.02-1.27.387-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25z"/></svg>
+                    +91 98127 67276
+                </a>
+                
+                <!-- Custom Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-stone-200 focus:outline-none p-2" aria-label="Toggle Menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path id="menuPath" stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="fixed inset-0 z-40 bg-luxury-dark/98 flex flex-col justify-center items-center gap-8 text-lg font-serif tracking-[0.2em] transform translate-x-full transition-transform duration-500 ease-out">
+        <a href="#about" class="mobile-link text-stone-300 hover:text-luxury-gold transition-colors">THE AGENCY</a>
+        <a href="#services" class="mobile-link text-stone-300 hover:text-luxury-gold transition-colors">SERVICES</a>
+        <a href="#showcase" class="mobile-link text-stone-300 hover:text-luxury-gold transition-colors">PREVIEW</a>
+        <a href="#contact" class="mobile-link text-stone-300 hover:text-luxury-gold transition-colors">CONTACT</a>
+        <div class="h-[1px] w-24 bg-luxury-gold/20 my-2"></div>
+        <a href="tel:+919812767276" class="flex items-center gap-3 text-luxury-gold font-sans text-sm tracking-wider border border-luxury-gold/40 px-6 py-3 rounded-full bg-luxury-gold/5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.387a12.035 12.035 0 0 1-7.108-7.108c-.145-.44.02-1.27.387-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25z"/></svg>
+            +91 98127 67276
+        </a>
+    </div>
+
+    <!-- Hero / Main Section (First Page) -->
+    <main class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+        <!-- Subtle luxury abstract backgrounds -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_30%,rgba(212,175,55,0.06),transparent_50%)]"></div>
+        <div class="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-luxury-gold/5 blur-[120px]"></div>
+
+        <div class="max-w-7xl mx-auto px-6 w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            
+            <!-- Left Column: Agency Philosophy & Call to Action -->
+            <div class="lg:col-span-7 flex flex-col justify-center text-center lg:text-left space-y-8">
+                
+                <!-- Premium Subheading Accent -->
+                <div class="inline-flex items-center justify-center lg:justify-start gap-3">
+                    <span class="w-12 h-[1px] bg-luxury-gold"></span>
+                    <span class="text-[10px] md:text-xs tracking-[0.4em] font-semibold text-luxury-gold uppercase">ESTABLISHED EXCELLENCE</span>
+                </div>
+
+                <!-- Main Luxury Heading -->
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.1] text-white font-medium tracking-tight">
+                    Redefining <br class="hidden sm:inline" />
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-luxury-champagne via-luxury-gold to-luxury-bronze">
+                        Dining Sophistication
+                    </span>
+                </h1>
+
+                <!-- Persuasive Luxury Copy -->
+                <p class="text-sm md:text-base text-stone-400 font-light max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                    Welcome to <strong class="text-stone-200 font-medium">KARAN DIGITAL MENU AGENCY</strong>. We engineer bespoke, contactless luxury digital menu experiences for elite hotels, Michelin-starred bistros, and high-end dining lounges globally. Merging high-fashion aesthetics with seamless technology.
+                </p>
+
+                <!-- Key Contact details elegantly integrated -->
+                <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 md:gap-6">
+                    <!-- Direct Action Dial Button -->
+                    <a href="tel:+919812767276" class="w-full sm:w-auto text-center px-8 py-4 bg-gradient-to-r from-luxury-bronze via-luxury-gold to-luxury-bronze hover:from-luxury-gold hover:to-luxury-gold text-luxury-dark font-semibold text-xs tracking-[0.2em] rounded-md transition-all duration-300 shadow-xl shadow-luxury-gold/10 gold-glow-hover flex items-center justify-center gap-3">
+                        <svg class="w-4 h-4 fill-luxury-dark" viewBox="0 0 24 24"><path d="M21.384 17.791c-1.246-1.127-2.943-1.639-4.551-1.365-.724.119-1.417.432-1.996.945l-.946.857c-2.486-1.21-4.545-3.235-5.776-5.683l.872-.931c.547-.585.867-1.303.978-2.052.228-1.587-.308-3.242-1.425-4.453l-2.073-2.185c-.961-.951-2.493-.951-3.454 0l-1.31 1.3c-2.148 2.148-2.585 5.433-.997 8.012 3.824 6.223 9.043 11.386 15.344 15.138 2.534 1.509 5.767 1.051 7.866-1.048l1.314-1.308c.951-.951.951-2.493 0-3.454l-2.327-2.172z"/></svg>
+                        CALL +91 98127 67276
+                    </a>
+                    
+                    <!-- Secondary Clipboard Action Button -->
+                    <button onclick="copyNumberToClipboard()" class="w-full sm:w-auto px-8 py-4 border border-white/10 hover:border-luxury-gold/50 bg-white/[0.02] hover:bg-white/[0.05] text-stone-200 text-xs tracking-[0.2em] rounded-md transition-all duration-300 flex items-center justify-center gap-2">
+                        <span id="copyText">COPY CONTACT</span>
+                        <svg class="w-3.5 h-3.5 text-stone-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 7.5V6.108c0-1.135.845-2.098 1.976-2.192.373-.03.748-.057 1.123-.08M15.75 18H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08M15.75 18.75v-1.875a3.375 3.375 0 0 0-3.375-3.375h-1.5a1.125 1.125 0 0 1-1.125-1.125v-1.5A3.375 3.375 0 0 0 6.375 7.5H5.25m11.9-3.664A2.251 2.251 0 0 0 15 2.25h-1.5a2.251 2.251 0 0 0-2.15 1.586m5.8 0c.065.21.1.433.1.664v.75h-6V4.5c0-.231.035-.454.1-.664M6.75 7.5H4.875c-.621 0-1.125.504-1.125 1.125v12c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V16.5a9 9 0 0 0-9-9z"/></svg>
+                    </button>
+                </div>
+
+                <!-- Trust Badge Grid -->
+                <div class="pt-8 border-t border-white/5 grid grid-cols-3 gap-4 text-center lg:text-left">
+                    <div>
+                        <div class="font-serif text-xl md:text-2xl text-white font-semibold">100%</div>
+                        <div class="text-[9px] tracking-[0.2em] text-stone-500 uppercase mt-1">Touchless luxury</div>
+                    </div>
+                    <div>
+                        <div class="font-serif text-xl md:text-2xl text-white font-semibold">0.2s</div>
+                        <div class="text-[9px] tracking-[0.2em] text-stone-500 uppercase mt-1">Load Time Speed</div>
+                    </div>
+                    <div>
+                        <div class="font-serif text-xl md:text-2xl text-white font-semibold">Bespeaking</div>
+                        <div class="text-[9px] tracking-[0.2em] text-stone-500 uppercase mt-1">Visual Branding</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Column: Premium Frame with Provided QR Image -->
+            <div class="lg:col-span-5 flex flex-col items-center justify-center">
+                <!-- Golden Aura surrounding the premium design showcase -->
+                <div class="relative group w-full max-w-[340px] sm:max-w-[380px] p-1 bg-gradient-to-b from-luxury-gold/40 via-transparent to-luxury-gold/5 rounded-3xl gold-glow transition-all duration-700">
+                    
+                    <!-- Outer Decorative Border Layer -->
+                    <div class="bg-luxury-charcoal p-6 sm:p-8 rounded-[22px] flex flex-col items-center">
+                        
+                        <!-- Top status line for luxury design element -->
+                        <div class="w-full flex justify-between items-center text-[10px] tracking-widest text-stone-500 mb-6 uppercase">
+                            <span>SCAN ME TO EXPLORE</span>
+                            <span class="text-luxury-gold flex items-center gap-1">
+                                <span class="w-1.5 h-1.5 rounded-full bg-luxury-gold animate-ping"></span> LIVE DEMO
+                            </span>
+                        </div>
+
+                        <!-- Main Image frame (luxury-styled) -->
+                        <div class="relative bg-white p-4 rounded-xl overflow-hidden shadow-2xl transition-transform duration-500 hover:scale-[1.02] cursor-pointer">
+                            <!-- Premium overlay borders for exquisite craftsmanship feel -->
+                            <div class="absolute inset-0 border-[3px] border-double border-luxury-dark/10 rounded-xl pointer-events-none"></div>
+                            
+                            <img 
+                                src="https://i.ibb.co/k2LQ69tT/qr-mnml-1779523626698.png" 
+                                alt="Luxury Minimalist QR Code Karan Digital Menu" 
+                                class="w-full h-auto object-cover rounded-md"
+                                onerror="this.onerror=null; this.src='https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://i.ibb.co/k2LQ69tT/qr-mnml-1779523626698.png'; console.log('Primary image failed, using backup template.')"
+                            />
+                        </div>
+
+                        <!-- Bottom Brand Mark on QR Frame -->
+                        <div class="mt-6 text-center space-y-1">
+                            <h4 class="font-serif text-xs tracking-[0.3em] text-stone-300 font-semibold uppercase">MINIMAL LUXURY QR</h4>
+                            <p class="text-[10px] text-luxury-gold tracking-widest font-light uppercase">KARAN DIGITAL MENU AGENCY</p>
+                        </div>
+
+                    </div>
+
+                    <!-- Ambient Floating Decorative Tags -->
+                    <div class="absolute -bottom-5 -right-5 bg-luxury-gold text-luxury-dark text-[10px] font-bold tracking-[0.2em] uppercase px-4 py-2 rounded-md shadow-lg font-sans">
+                        Premium Design
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Success Feedback Custom Toast -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 bg-luxury-charcoal border border-luxury-gold/40 text-stone-200 px-6 py-4 rounded-lg shadow-2xl tracking-wider text-xs transform translate-y-20 opacity-0 transition-all duration-500 flex items-center gap-3">
+        <svg class="w-5 h-5 text-luxury-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <span id="toastMessage">Contact number copied beautifully!</span>
+    </div>
+
+    <!-- Agency Philosophy / About Section -->
+    <section id="about" class="py-24 bg-luxury-charcoal relative">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            
+            <div class="space-y-6">
+                <div class="inline-flex items-center gap-3">
+                    <span class="w-8 h-[1px] bg-luxury-gold"></span>
+                    <span class="text-[10px] tracking-[0.3em] font-medium text-luxury-gold uppercase">OUR STATEMENT</span>
+                </div>
+                <h2 class="font-serif text-3xl md:text-4xl text-white font-medium leading-snug">
+                    Bridging Taste, Style, & Touchless Convenience
+                </h2>
+                <p class="text-sm text-stone-400 leading-relaxed font-light">
+                    At KARAN, we believe a restaurant's digital presence shouldn't feel like a standard spreadsheet list. It must mirror the meticulous effort put into the dishes, the immaculate decor, and the five-star service of your venue. 
+                </p>
+                <p class="text-sm text-stone-400 leading-relaxed font-light">
+                    Our customized solutions offer unmatched swiftness in rendering menu changes dynamically from any device, letting you modify ingredients, reflect luxury daily pricing, and swap seasonal menus in less than ten seconds.
+                </p>
+            </div>
+
+            <!-- Interactive Aesthetic Features Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Card 1 -->
+                <div class="p-8 bg-luxury-dark/40 border border-white/5 rounded-xl hover:border-luxury-gold/30 transition-all duration-300">
+                    <div class="w-10 h-10 rounded-lg bg-luxury-gold/10 flex items-center justify-center text-luxury-gold mb-6 font-serif text-lg font-bold">I</div>
+                    <h3 class="font-serif text-sm tracking-widest text-white mb-2 uppercase">Custom Art QR</h3>
+                    <p class="text-xs text-stone-500 leading-relaxed font-light">
+                        Individually stylized custom art QR frames curated to fit and enhance your restaurant's unique brand identity.
+                    </p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 bg-luxury-dark/40 border border-white/5 rounded-xl hover:border-luxury-gold/30 transition-all duration-300">
+                    <div class="w-10 h-10 rounded-lg bg-luxury-gold/10 flex items-center justify-center text-luxury-gold mb-6 font-serif text-lg font-bold">II</div>
+                    <h3 class="font-serif text-sm tracking-widest text-white mb-2 uppercase">Fluid Layouts</h3>
+                    <p class="text-xs text-stone-500 leading-relaxed font-light">
+                        Responsive fluid menus styled meticulously for absolute precision on any mobile phone or luxury tablet screen.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services & Pricing Strategy -->
+    <section id="services" class="py-24 bg-luxury-dark relative">
+        <div class="max-w-7xl mx-auto px-6 text-center space-y-4 mb-16">
+            <div class="inline-flex items-center gap-3">
+                <span class="w-8 h-[1px] bg-luxury-gold"></span>
+                <span class="text-[10px] tracking-[0.3em] font-medium text-luxury-gold uppercase">TAILORED PACKAGES</span>
+                <span class="w-8 h-[1px] bg-luxury-gold"></span>
+            </div>
+            <h2 class="font-serif text-3xl md:text-5xl text-white font-medium">Bespoke Design Tiers</h2>
+            <p class="text-xs md:text-sm text-stone-500 max-w-xl mx-auto font-light leading-relaxed">
+                Choose the design depth that fits your luxury establishment's criteria. Every tier delivers unmatched fluid speed.
+            </p>
+        </div>
+
+        <!-- Luxury Tiers Cards Grid -->
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Tier 1 -->
+            <div class="bg-luxury-charcoal p-8 rounded-2xl border border-white/5 hover:border-luxury-gold/20 transition-all duration-500 flex flex-col justify-between">
+                <div>
+                    <span class="text-[10px] tracking-[0.2em] text-luxury-gold uppercase font-semibold">01 / BOUTIQUE BISTRO</span>
+                    <h3 class="font-serif text-2xl text-white mt-2 mb-4 font-semibold">Chic Core</h3>
+                    <div class="h-[1px] w-full bg-white/10 my-4"></div>
+                    <ul class="space-y-3.5 text-xs text-stone-400 font-light tracking-wide text-left">
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Stylized Minimal QR Code Design
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Up to 5 Category Menus (Fluid UI)
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Dynamic Live Price Updates
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Direct Telephone Ordering Option
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-8">
+                    <a href="#contact" class="block w-full py-3.5 text-center text-[10px] font-semibold tracking-[0.2em] border border-white/10 hover:border-luxury-gold text-stone-300 hover:text-luxury-gold bg-transparent transition-all duration-300 rounded uppercase">Select Plan</a>
+                </div>
+            </div>
+
+            <!-- Tier 2 (Highlighted/Standard Luxury) -->
+            <div class="bg-luxury-charcoal p-8 rounded-2xl border-2 border-luxury-gold/50 relative flex flex-col justify-between gold-glow">
+                <span class="absolute top-0 right-8 transform -translate-y-1/2 bg-luxury-gold text-luxury-dark text-[9px] font-bold tracking-widest uppercase px-3 py-1 rounded">MOST POPULAR</span>
+                <div>
+                    <span class="text-[10px] tracking-[0.2em] text-luxury-gold uppercase font-semibold">02 / GRAND SALON</span>
+                    <h3 class="font-serif text-2xl text-white mt-2 mb-4 font-semibold">Signature Atelier</h3>
+                    <div class="h-[1px] w-full bg-white/10 my-4"></div>
+                    <ul class="space-y-3.5 text-xs text-stone-300 font-light tracking-wide text-left">
+                        <li class="flex items-center gap-2.5 font-medium">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Bespoke Minimal QR Art Framing
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Unlimited Custom Categories
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> High-Resolution Gastronomy Imagery
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Multi-Language Support Elegance
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Luxury Interactive Table Mapping
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-8">
+                    <a href="#contact" class="block w-full py-3.5 text-center text-[10px] font-bold tracking-[0.2em] bg-luxury-gold text-luxury-dark hover:bg-white hover:text-luxury-dark transition-all duration-300 rounded uppercase">Inquire Atelier</a>
+                </div>
+            </div>
+
+            <!-- Tier 3 -->
+            <div class="bg-luxury-charcoal p-8 rounded-2xl border border-white/5 hover:border-luxury-gold/20 transition-all duration-500 flex flex-col justify-between">
+                <div>
+                    <span class="text-[10px] tracking-[0.2em] text-luxury-gold uppercase font-semibold">03 / PALACE & RESERVES</span>
+                    <h3 class="font-serif text-2xl text-white mt-2 mb-4 font-semibold">Imperial Edition</h3>
+                    <div class="h-[1px] w-full bg-white/10 my-4"></div>
+                    <ul class="space-y-3.5 text-xs text-stone-400 font-light tracking-wide text-left">
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Hand-tailored QR with metal card integrations
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Complete Custom Domain Hospitality Portal
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Direct Sommelier Selection System
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="w-1 h-1 rounded-full bg-luxury-gold"></span> Elite Analytics dashboard
+                        </li>
+                    </ul>
+                </div>
+                <div class="mt-8">
+                    <a href="#contact" class="block w-full py-3.5 text-center text-[10px] font-semibold tracking-[0.2em] border border-white/10 hover:border-luxury-gold text-stone-300 hover:text-luxury-gold bg-transparent transition-all duration-300 rounded uppercase">Select Plan</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interactive Interactive Live Preview Area -->
+    <section id="showcase" class="py-24 bg-luxury-charcoal relative">
+        <div class="max-w-7xl mx-auto px-6 text-center space-y-4 mb-16">
+            <div class="inline-flex items-center gap-3">
+                <span class="w-8 h-[1px] bg-luxury-gold"></span>
+                <span class="text-[10px] tracking-[0.3em] font-medium text-luxury-gold uppercase">THE USER EXPERIENCE</span>
+                <span class="w-8 h-[1px] bg-luxury-gold"></span>
+            </div>
+            <h2 class="font-serif text-3xl md:text-5xl text-white font-medium">Visual Harmony on Every Device</h2>
+            <p class="text-xs md:text-sm text-stone-400 max-w-xl mx-auto font-light">
+                Click on the categories in the interactive smartphone replica below to feel the intuitive menu transitions we craft for our premium dining houses.
+            </p>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-6 flex flex-col md:flex-row gap-12 items-center justify-center">
+            
+            <!-- Smartphone Shell Interactive Simulator -->
+            <div class="w-[280px] h-[560px] bg-luxury-dark rounded-[40px] border-[6px] border-stone-800 shadow-2xl relative p-3 flex flex-col justify-between gold-glow transition-all duration-500 overflow-hidden">
+                <!-- Phone Ear Speaker & camera notch -->
+                <div class="absolute top-1 left-1/2 transform -translate-x-1/2 w-28 h-5 bg-stone-800 rounded-b-xl z-20"></div>
+
+                <!-- Simulation Internal Screen -->
+                <div class="bg-luxury-dark w-full h-full rounded-[30px] overflow-y-auto p-4 pt-8 text-stone-300 flex flex-col justify-between scrollbar-none relative z-10">
+                    
+                    <!-- Restaurant Simulator Header -->
+                    <div class="text-center space-y-1 py-4 border-b border-white/5">
+                        <span class="font-serif text-[11px] tracking-widest text-luxury-gold">L'ATELIER DE KARAN</span>
+                        <p class="text-[8px] uppercase tracking-widest text-stone-500">Fine Gastronomy</p>
+                    </div>
+
+                    <!-- Simulator Categories (Interactive) -->
+                    <div class="my-4 flex justify-between gap-1 text-[8px] tracking-wider border-b border-white/5 pb-2">
+                        <button onclick="changeSimMenu('starters')" id="starters-tab" class="sim-tab text-luxury-gold font-medium uppercase focus:outline-none">Appetizers</button>
+                        <button onclick="changeSimMenu('mains')" id="mains-tab" class="sim-tab text-stone-500 font-light uppercase focus:outline-none">Mains</button>
+                        <button onclick="changeSimMenu('desserts')" id="desserts-tab" class="sim-tab text-stone-500 font-light uppercase focus:outline-none">Sweet Ends</button>
+                    </div>
+
+                    <!-- Simulator Menu Item list -->
+                    <div id="sim-menu-content" class="flex-grow space-y-4 pt-2">
+                        <!-- Default Starters Items -->
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h5 class="text-[10px] font-semibold text-white tracking-wide">CAVIAR IMPÉRIAL</h5>
+                                    <p class="text-[8px] text-stone-500 font-light mt-0.5">Classic service with blinis and chives</p>
+                                </div>
+                                <span class="text-[10px] font-serif text-luxury-gold font-medium">$120</span>
+                            </div>
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h5 class="text-[10px] font-semibold text-white tracking-wide">FOIE GRAS CHAUD</h5>
+                                    <p class="text-[8px] text-stone-500 font-light mt-0.5">Warm duck foie gras with mission figs</p>
+                                </div>
+                                <span class="text-[10px] font-serif text-luxury-gold font-medium">$45</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Simulator Footer -->
+                    <div class="pt-4 border-t border-white/5 text-center">
+                        <p class="text-[7px] text-stone-600 tracking-wider">TAP ANY TAB ABOVE TO DEMO NAVIGABILITY</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Descriptive instructions beside the smartphone mockup -->
+            <div class="space-y-6 max-w-sm text-left">
+                <div class="space-y-2">
+                    <span class="text-luxury-gold font-serif text-2xl font-bold">0.18s</span>
+                    <h4 class="font-serif text-lg text-white font-medium">Ultra-Fast Responsive Loading</h4>
+                    <p class="text-xs text-stone-400 font-light leading-relaxed">
+                        We optimize visual assets directly inside standard code layers, guaranteeing instant loading speed even in areas with sparse network signal coverage, like deep inside basements or historic architectural venues.
+                    </p>
+                </div>
+                <div class="space-y-2 pt-4 border-t border-white/5">
+                    <span class="text-luxury-gold font-serif text-2xl font-bold">0%</span>
+                    <h4 class="font-serif text-lg text-white font-medium">No App Downloads Required</h4>
+                    <p class="text-xs text-stone-400 font-light leading-relaxed">
+                        Your guests simply scan the elegant design (such as the one shown in our first page hero element) and immediately load the gorgeous menu layout on any browser platform, without downloads.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Consultation / Contact Section (Single Page Action) -->
+    <section id="contact" class="py-24 bg-luxury-dark relative">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+            
+            <!-- Left Info Column -->
+            <div class="lg:col-span-5 space-y-8">
+                <div class="space-y-4">
+                    <div class="inline-flex items-center gap-3">
+                        <span class="w-8 h-[1px] bg-luxury-gold"></span>
+                        <span class="text-[10px] tracking-[0.3em] font-medium text-luxury-gold uppercase">INQUIRIES</span>
+                    </div>
+                    <h2 class="font-serif text-3xl md:text-4xl text-white font-medium leading-tight">Elevate Your Menu Standard Today</h2>
+                    <p class="text-sm text-stone-400 font-light leading-relaxed">
+                        Ready to elevate your establishment’s interactive visual dining language? Connect directly with Karan Digital Menu Agency to initiate your tailored menu development.
+                    </p>
+                </div>
+
+                <!-- Structured Contacts -->
+                <div class="space-y-6">
+                    <a href="tel:+919812767276" class="flex items-center gap-4 group cursor-pointer">
+                        <div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-luxury-gold bg-luxury-charcoal group-hover:border-luxury-gold transition-all duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.387a12.035 12.035 0 0 1-7.108-7.108c-.145-.44.02-1.27.387-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25z"/></svg>
+                        </div>
+                        <div>
+                            <span class="text-[10px] tracking-widest text-stone-500 uppercase block font-medium">HOTLINE DIAL DIRECT</span>
+                            <span class="text-sm md:text-base font-semibold text-white tracking-wide group-hover:text-luxury-gold transition-colors">+91 98127 67276</span>
+                        </div>
+                    </a>
+
+                    <div onclick="copyNumberToClipboard()" class="flex items-center gap-4 group cursor-pointer">
+                        <div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center text-luxury-gold bg-luxury-charcoal group-hover:border-luxury-gold transition-all duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 7.5V6.108c0-1.135.845-2.098 1.976-2.192.373-.03.748-.057 1.123-.08M15.75 18H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08M15.75 18.75v-1.875a3.375 3.375 0 0 0-3.375-3.375h-1.5a1.125 1.125 0 0 1-1.125-1.125v-1.5A3.375 3.375 0 0 0 6.375 7.5H5.25m11.9-3.664A2.251 2.251 0 0 0 15 2.25h-1.5a2.251 2.251 0 0 0-2.15 1.586m5.8 0c.065.21.1.433.1.664v.75h-6V4.5c0-.231.035-.454.1-.664M6.75 7.5H4.875c-.621 0-1.125.504-1.125 1.125v12c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V16.5a9 9 0 0 0-9-9z"/></svg>
+                        </div>
+                        <div>
+                            <span class="text-[10px] tracking-widest text-stone-500 uppercase block font-medium">WHATSAPP / TELEGRAM</span>
+                            <span class="text-sm md:text-base font-semibold text-white tracking-wide group-hover:text-luxury-gold transition-colors">Click to copy contact details</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Interactive Form Column -->
+            <div class="lg:col-span-7 bg-luxury-charcoal p-8 md:p-10 rounded-2xl border border-white/5 gold-glow relative">
+                <h3 class="font-serif text-xl md:text-2xl text-white font-medium mb-6">Request A Custom Design Sample</h3>
+                
+                <form id="contactForm" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-[10px] tracking-widest text-stone-400 uppercase font-medium">Your Name</label>
+                            <input required type="text" id="clientName" placeholder="e.g. Alexander Mercer" class="w-full bg-luxury-dark border border-white/10 focus:border-luxury-gold text-stone-200 px-4 py-3 rounded-md text-xs tracking-wider focus:outline-none transition-all duration-300">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] tracking-widest text-stone-400 uppercase font-medium">Establishment / Venue</label>
+                            <input required type="text" id="venueName" placeholder="e.g. Royal Dining Lounge" class="w-full bg-luxury-dark border border-white/10 focus:border-luxury-gold text-stone-200 px-4 py-3 rounded-md text-xs tracking-wider focus:outline-none transition-all duration-300">
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-[10px] tracking-widest text-stone-400 uppercase font-medium">Contact Phone</label>
+                            <input required type="tel" id="clientPhone" placeholder="e.g. +91 XXXXX XXXXX" class="w-full bg-luxury-dark border border-white/10 focus:border-luxury-gold text-stone-200 px-4 py-3 rounded-md text-xs tracking-wider focus:outline-none transition-all duration-300">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] tracking-widest text-stone-400 uppercase font-medium">Primary Cuisine Theme</label>
+                            <input type="text" id="cuisineTheme" placeholder="e.g. French Classic, Contemporary Sushi" class="w-full bg-luxury-dark border border-white/10 focus:border-luxury-gold text-stone-200 px-4 py-3 rounded-md text-xs tracking-wider focus:outline-none transition-all duration-300">
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[10px] tracking-widest text-stone-400 uppercase font-medium">Aesthetic Preferences</label>
+                        <textarea id="aestheticPrefs" rows="3" placeholder="Tell us if you prefer dark-mode minimalism, luxury gold frames, or dynamic catalog-style UI layouts..." class="w-full bg-luxury-dark border border-white/10 focus:border-luxury-gold text-stone-200 px-4 py-3 rounded-md text-xs tracking-wider focus:outline-none transition-all duration-300"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 bg-luxury-gold hover:bg-white text-luxury-dark font-semibold text-xs tracking-[0.2em] rounded-md transition-all duration-300 uppercase">
+                        SUBMIT INQUIRY
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-dark border-t border-white/5 py-12 text-center relative z-10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex flex-col items-center md:items-start text-center md:text-left">
+                <span class="font-serif tracking-[0.25em] text-white text-base font-semibold">KARAN</span>
+                <span class="font-sans text-[8px] tracking-[0.4em] text-luxury-gold -mt-1 font-medium">DIGITAL MENU AGENCY</span>
+                <p class="text-[10px] text-stone-500 mt-2 font-light">Crafting the world's most luxurious visual food guides.</p>
+            </div>
+            
+            <div class="text-center md:text-right space-y-2 text-[10px] tracking-[0.25em] font-medium text-stone-400">
+                <p>© 2026 KARAN DIGITAL MENU AGENCY. ALL RIGHTS RESERVED.</p>
+                <p class="text-[9px] text-stone-600 tracking-[0.1em]">Designed under luxury minimalist guidelines.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp/Instant Action Button -->
+    <a href="https://wa.me/919812767276" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 left-6 z-40 bg-[#25D366] hover:bg-emerald-600 text-white p-3.5 rounded-full shadow-2xl transition-all duration-300 flex items-center justify-center transform hover:scale-110" aria-label="Chat on WhatsApp">
+        <svg class="w-6 h-6 fill-white" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.62.962 3.21 1.493 4.904 1.495 5.427.001 9.843-4.414 9.846-9.842.002-2.63-1.023-5.101-2.885-6.964C16.65 1.982 14.18 .959 11.551.959c-5.432 0-9.851 4.418-9.854 9.847-.001 1.83.499 3.591 1.453 5.137l-.991 3.616 3.72-.975zm13.102-7.234c-.104-.174-.388-.28-.813-.493-.425-.213-2.514-1.24-2.904-1.382-.39-.142-.674-.213-.958.213-.284.426-1.099 1.383-1.348 1.667-.248.284-.496.319-.921.106-.425-.213-1.794-.661-3.419-2.112-1.264-1.127-2.117-2.52-2.365-2.946-.248-.426-.026-.656.186-.868.191-.191.425-.497.638-.745.213-.248.284-.426.425-.71.142-.284.071-.532-.035-.745-.106-.213-.958-2.307-1.312-3.159-.345-.828-.694-.716-.958-.729-.248-.013-.532-.015-.816-.015s-.744.106-1.134.532c-.39.426-1.489 1.454-1.489 3.546 0 2.092 1.524 4.113 1.737 4.397.213.284 3.001 4.582 7.271 6.424 1.015.438 1.808.7 2.421.895 1.021.325 1.95.278 2.685.168.818-.124 2.514-.1.353.186-1.028.1.353-.186-1.028-.1-.416-.319-2.093-1.24-2.519-1.417zm0 0"/></svg>
+    </a>
+
+    <!-- Primary Interaction Javascript Engine -->
+    <script>
+        // Custom Copy clipboard action (supporting strict fallback patterns for iFrame constraints)
+        function copyNumberToClipboard() {
+            const tempInput = document.createElement("input");
+            tempInput.value = "+919812767276";
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            tempInput.setSelectionRange(0, 99999); // Mobile compatibility
+
+            try {
+                const successful = document.execCommand("copy");
+                if (successful) {
+                    showToast("Successfully copied: +91 98127 67276");
+                    const copyTextEl = document.getElementById("copyText");
+                    copyTextEl.innerText = "COPIED!";
+                    setTimeout(() => {
+                        copyTextEl.innerText = "COPY CONTACT";
+                    }, 3000);
+                } else {
+                    showToast("Failed to copy automatically. Please note: +91 98127 67276");
+                }
+            } catch (err) {
+                showToast("Failed to copy. Please dial directly: +91 98127 67276");
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Show tailored dynamic toast notification
+        function showToast(message) {
+            const toast = document.getElementById("toast");
+            const toastMsg = document.getElementById("toastMessage");
+            toastMsg.innerText = message;
+            
+            // Slide in & fade active
+            toast.classList.remove("translate-y-20", "opacity-0");
+            toast.classList.add("translate-y-0", "opacity-100");
+
+            setTimeout(() => {
+                toast.classList.remove("translate-y-0", "opacity-100");
+                toast.classList.add("translate-y-20", "opacity-0");
+            }, 4000);
+        }
+
+        // Handle luxury design form inquiries without native alerts
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById("clientName").value;
+            const venue = document.getElementById("venueName").value;
+            showToast(`Thank you ${name}! Your request for ${venue} has been received.`);
+            document.getElementById("contactForm").reset();
+        }
+
+        // Mobile responsive sidebar drawer
+        const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const menuPath = document.getElementById("menuPath");
+        let isMenuOpen = false;
+
+        mobileMenuBtn.addEventListener("click", () => {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.classList.remove("translate-x-full");
+                // Morph to close symbol
+                menuPath.setAttribute("d", "M6 18L18 6M6 6l12 12");
+            } else {
+                mobileMenu.classList.add("translate-x-full");
+                // Morph to menu hamburger
+                menuPath.setAttribute("d", "M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5");
+            }
+        });
+
+        // Close mobile drawer on navigation click
+        document.querySelectorAll(".mobile-link").forEach(link => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("translate-x-full");
+                menuPath.setAttribute("d", "M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5");
+                isMenuOpen = false;
+            });
+        });
+
+        // Interactive Smartphone Simulator Data Switcher
+        const simData = {
+            starters: `
+                <div class="space-y-4 animate-fade-in">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h5 class="text-[10px] font-semibold text-white tracking-wide">CAVIAR IMPÉRIAL</h5>
+                            <p class="text-[8px] text-stone-500 font-light mt-0.5">Classic service with blinis and chives</p>
+                        </div>
+                        <span class="text-[10px] font-serif text-luxury-gold font-medium">$120</span>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h5 class="text-[10px] font-semibold text-white tracking-wide">FOIE GRAS CHAUD</h5>
+                            <p class="text-[8px] text-stone-500 font-light mt-0.5">Warm duck foie gras with mission figs</p>
+                        </div>
+                        <span class="text-[10px] font-serif text-luxury-gold font-medium">$45</span>
+                    </div>
+                </div>
+            `,
+            mains: `
+                <div class="space-y-4">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h5 class="text-[10px] font-semibold text-white tracking-wide">A5 WAGYU STRIPLOIN</h5>
+                            <p class="text-[8px] text-stone-500 font-light mt-0.5">Perfectly seared, served with truffled jus</p>
+                        </div>
+                        <span class="text-[10px] font-serif text-luxury-gold font-medium">$195</span>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h5 class="text-[10px] font-semibold text-white tracking-wide">HOMARD EN COCOTTE</h5>
+                            <p class="text-[8px] text-stone-500 font-light mt-0.5">Brittany blue lobster with sea vegetables</p>
+                        </div>
+                        <span class="text-[10px] font-serif text-luxury-gold font-medium">$85</span>
+                    </div>
+                </div>
+            `,
+            desserts: `
+                <div class="space-y-4">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h5 class="text-[10px] font-semibold text-white tracking-wide">GOLD SUNDAE L'ÉTOILE</h5>
+                            <p class="text-[8px] text-stone-500 font-light mt-0.5">Madagascar vanilla cream, 24k gold leaf</p>
+                        </div>
+                        <span class="text-[10px] font-serif text-luxury-gold font-medium">$35</span>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h5 class="text-[10px] font-semibold text-white tracking-wide">VALRHONA SOUFFLÉ</h5>
+                            <p class="text-[8px] text-stone-500 font-light mt-0.5">Dark chocolate soufflé, salted caramel ice cream</p>
+                        </div>
+                        <span class="text-[10px] font-serif text-luxury-gold font-medium">$28</span>
+                    </div>
+                </div>
+            `
+        };
+
+        function changeSimMenu(category) {
+            // Update active state classes on tabs
+            document.querySelectorAll(".sim-tab").forEach(tab => {
+                tab.classList.remove("text-luxury-gold", "font-medium");
+                tab.classList.add("text-stone-500", "font-light");
+            });
+
+            const activeTab = document.getElementById(`${category}-tab`);
+            activeTab.classList.add("text-luxury-gold", "font-medium");
+            activeTab.classList.remove("text-stone-500", "font-light");
+
+            // Update content display inside simulated smartphone
+            const contentContainer = document.getElementById("sim-menu-content");
+            contentContainer.innerHTML = simData[category];
+        }
+    </script>
+</body>
+</html>
+
+```
